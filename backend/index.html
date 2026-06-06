@@ -1,0 +1,471 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Mostafizur Rahman — Backend & Devops Engineer</title>
+        <meta
+            name="description"
+            content="Mostafizur Rahman — Backend Engineer specializing in distributed systems, cloud infrastructure, and DevOps." />
+        <link rel="stylesheet" href="style.css" />
+        <link
+            rel="icon"
+            href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚙</text></svg>" />
+    </head>
+    <body>
+        <nav id="navbar">
+            <span class="nav-name">MR</span>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#stack" class="nav-link">Stack</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#devops" class="nav-link">DevOps</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li>
+                    <a
+                        href="https://github.com/mostafizur-raahman"
+                        target="_blank"
+                        rel="noopener"
+                        class="nav-link nav-gh"
+                        >GitHub</a
+                    >
+                </li>
+            </ul>
+        </nav>
+
+        <main>
+            <section class="hero" id="about">
+                <h1>Mostafizur Rahman</h1>
+                <p class="hero-subtitle">Backend Engineer</p>
+                <p class="hero-desc">
+                    Building resilient distributed systems and cloud
+                    infrastructure. Focused on performance, reliability, and
+                    clean architecture at scale.
+                </p>
+                <div class="hero-tags">
+                    <span class="tag">Go</span>
+                    <span class="tag">Node.js</span>
+                    <span class="tag">Kubernetes</span>
+                    <span class="tag">AWS</span>
+                    <span class="tag">Terraform</span>
+                </div>
+            </section>
+
+            <section class="section" id="stack">
+                <h2>Tech Stack</h2>
+                <div class="tech-grid">
+                    <div class="tech-category">
+                        <h3>Languages</h3>
+                        <ul>
+                            <li>Go</li>
+                            <li>Node.js</li>
+                            <li>TypeScript</li>
+                        </ul>
+                    </div>
+                    <div class="tech-category">
+                        <h3>Frameworks</h3>
+                        <ul>
+                            <li>NestJS</li>
+                            <li>Express</li>
+                            <li>Gin</li>
+                            <li>Fiber</li>
+                        </ul>
+                    </div>
+                    <div class="tech-category">
+                        <h3>Databases</h3>
+                        <ul>
+                            <li>PostgreSQL</li>
+                            <li>MongoDB</li>
+                            <li>Redis</li>
+                        </ul>
+                    </div>
+                    <div class="tech-category">
+                        <h3>Message Brokers</h3>
+                        <ul>
+                            <li>Kafka</li>
+                            <li>RabbitMQ</li>
+                            <li>NATS</li>
+                        </ul>
+                    </div>
+                    <div class="tech-category">
+                        <h3>Orchestration</h3>
+                        <ul>
+                            <li>Kubernetes</li>
+                            <li>EKS / GKE / AKS</li>
+                        </ul>
+                    </div>
+                    <div class="tech-category">
+                        <h3>CI/CD & GitOps</h3>
+                        <ul>
+                            <li>ArgoCD</li>
+                            <li>GitHub Actions</li>
+                            <li>GitLab CI</li>
+                        </ul>
+                    </div>
+                    <div class="tech-category">
+                        <h3>Infrastructure</h3>
+                        <ul>
+                            <li>Pulumi</li>
+                            <li>AWS CDK</li>
+                            <li>Terraform</li>
+                        </ul>
+                    </div>
+                    <div class="tech-category">
+                        <h3>Observability</h3>
+                        <ul>
+                            <li>Prometheus</li>
+                            <li>Loki</li>
+                            <li>Grafana</li>
+                        </ul>
+                    </div>
+                    <div class="tech-category">
+                        <h3>Security</h3>
+                        <ul>
+                            <li>OAuth2</li>
+                            <li>JWT</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section" id="projects">
+                <h2>Projects</h2>
+                <div class="projects-list">
+                    <article class="project-card featured">
+                        <div class="project-header">
+                            <div>
+                                <span class="project-badge">Featured</span>
+                                <h3 class="project-title">
+                                    CloudBlog — Production-Grade Blog Platform
+                                </h3>
+                            </div>
+                            <a
+                                href="https://github.com/mostafizur-raahman"
+                                target="_blank"
+                                rel="noopener"
+                                class="project-link-icon"
+                                aria-label="View on GitHub">
+                                <svg
+                                    width="18"
+                                    height="18"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="2"
+                                    viewBox="0 0 24 24">
+                                    <path
+                                        d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                                    <polyline points="15 3 21 3 21 9" />
+                                    <line x1="10" y1="14" x2="21" y2="3" />
+                                </svg>
+                            </a>
+                        </div>
+                        <p class="project-desc">
+                            A production-ready 3-tier blog platform built with a
+                            React frontend, Node.js REST API, and PostgreSQL
+                            database. Designed for high availability and
+                            horizontal scalability on cloud-native
+                            infrastructure.
+                        </p>
+                        <div class="pipeline-steps">
+                            <div class="pipeline-label">
+                                CI/CD Pipeline — 10 Stages
+                            </div>
+                            <div class="pipeline">
+                                <div class="pipeline-step">
+                                    <div class="step-dot"></div>
+                                    <div class="step-name">Lint</div>
+                                </div>
+                                <div class="pipeline-connector"></div>
+                                <div class="pipeline-step">
+                                    <div class="step-dot"></div>
+                                    <div class="step-name">Unit Test</div>
+                                </div>
+                                <div class="pipeline-connector"></div>
+                                <div class="pipeline-step">
+                                    <div class="step-dot"></div>
+                                    <div class="step-name">Build</div>
+                                </div>
+                                <div class="pipeline-connector"></div>
+                                <div class="pipeline-step">
+                                    <div class="step-dot"></div>
+                                    <div class="step-name">SAST</div>
+                                </div>
+                                <div class="pipeline-connector"></div>
+                                <div class="pipeline-step">
+                                    <div class="step-dot"></div>
+                                    <div class="step-name">Container Scan</div>
+                                </div>
+                                <div class="pipeline-connector"></div>
+                                <div class="pipeline-step">
+                                    <div class="step-dot"></div>
+                                    <div class="step-name">Push Image</div>
+                                </div>
+                                <div class="pipeline-connector"></div>
+                                <div class="pipeline-step">
+                                    <div class="step-dot"></div>
+                                    <div class="step-name">IaC Validate</div>
+                                </div>
+                                <div class="pipeline-connector"></div>
+                                <div class="pipeline-step">
+                                    <div class="step-dot"></div>
+                                    <div class="step-name">Staging Deploy</div>
+                                </div>
+                                <div class="pipeline-connector"></div>
+                                <div class="pipeline-step">
+                                    <div class="step-dot"></div>
+                                    <div class="step-name">
+                                        Integration Test
+                                    </div>
+                                </div>
+                                <div class="pipeline-connector"></div>
+                                <div class="pipeline-step">
+                                    <div class="step-dot active"></div>
+                                    <div class="step-name">Prod Deploy</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-highlights">
+                            <div class="highlight">
+                                <span class="highlight-icon">&#9650;</span>
+                                <div>
+                                    <strong>3-Tier Architecture</strong>
+                                    <span
+                                        >React + Node.js + PostgreSQL — fully
+                                        decoupled layers</span
+                                    >
+                                </div>
+                            </div>
+                            <div class="highlight">
+                                <span class="highlight-icon">&#9650;</span>
+                                <div>
+                                    <strong
+                                        >Kubernetes on AWS EKS Auto Mode</strong
+                                    >
+                                    <span
+                                        >Containerized with Docker, orchestrated
+                                        with HPA and rolling deploys</span
+                                    >
+                                </div>
+                            </div>
+                            <div class="highlight">
+                                <span class="highlight-icon">&#9650;</span>
+                                <div>
+                                    <strong
+                                        >Infrastructure as Code with
+                                        Terraform</strong
+                                    >
+                                    <span
+                                        >VPC, EKS cluster, IAM roles, and
+                                        security groups — all as code</span
+                                    >
+                                </div>
+                            </div>
+                            <div class="highlight">
+                                <span class="highlight-icon">&#9650;</span>
+                                <div>
+                                    <strong>DevSecOps Pipeline</strong>
+                                    <span
+                                        >SAST, container image scanning, IaC
+                                        validation baked into CI/CD</span
+                                    >
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-tags">
+                            <span class="tag sm">React</span>
+                            <span class="tag sm">Node.js</span>
+                            <span class="tag sm">PostgreSQL</span>
+                            <span class="tag sm">Docker</span>
+                            <span class="tag sm">Kubernetes</span>
+                            <span class="tag sm">AWS EKS</span>
+                            <span class="tag sm">Terraform</span>
+                            <span class="tag sm">Pulumi</span>
+                            <span class="tag sm">GitHub Actions</span>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <section class="section" id="devops">
+                <h2>DevOps Projects</h2>
+                <div class="devops-grid">
+                    <article class="devops-card">
+                        <div class="devops-card-header">
+                            <div class="devops-icon">&#9670;</div>
+                            <h3>EKS Auto Mode Cluster Provisioning</h3>
+                        </div>
+                        <p>
+                            Production-grade Kubernetes cluster on AWS EKS Auto
+                            Mode using Terraform. Includes VPC with
+                            public/private subnets, managed node groups, IAM
+                            IRSA, and cluster autoscaler configuration.
+                        </p>
+                        <div class="devops-tags">
+                            <span class="tag sm">Terraform</span>
+                            <span class="tag sm">AWS EKS</span>
+                            <span class="tag sm">Kubernetes</span>
+                            <span class="tag sm">IAM</span>
+                        </div>
+                    </article>
+
+                    <article class="devops-card">
+                        <div class="devops-card-header">
+                            <div class="devops-icon">&#9670;</div>
+                            <h3>GitOps Deployment with ArgoCD</h3>
+                        </div>
+                        <p>
+                            Implemented GitOps workflow using ArgoCD for
+                            continuous delivery. App-of-apps pattern with Helm
+                            charts, automated sync policies, and rollback
+                            capabilities for multi-environment deployments.
+                        </p>
+                        <div class="devops-tags">
+                            <span class="tag sm">ArgoCD</span>
+                            <span class="tag sm">Helm</span>
+                            <span class="tag sm">Kubernetes</span>
+                            <span class="tag sm">GitOps</span>
+                        </div>
+                    </article>
+
+                    <article class="devops-card">
+                        <div class="devops-card-header">
+                            <div class="devops-icon">&#9670;</div>
+                            <h3>Observability Stack — Prometheus + Grafana</h3>
+                        </div>
+                        <p>
+                            Deployed a full observability platform using
+                            kube-prometheus-stack. Custom dashboards for service
+                            SLOs, Loki for log aggregation, and Alertmanager for
+                            PagerDuty/Slack alerting.
+                        </p>
+                        <div class="devops-tags">
+                            <span class="tag sm">Prometheus</span>
+                            <span class="tag sm">Grafana</span>
+                            <span class="tag sm">Loki</span>
+                            <span class="tag sm">Alertmanager</span>
+                        </div>
+                    </article>
+
+                    <article class="devops-card">
+                        <div class="devops-card-header">
+                            <div class="devops-icon">&#9670;</div>
+                            <h3>Multi-Service Kafka Event Pipeline</h3>
+                        </div>
+                        <p>
+                            Designed an event-driven microservices architecture
+                            using Kafka as the backbone. Producer/consumer
+                            services in Go with schema registry, dead-letter
+                            queues, and consumer group rebalancing.
+                        </p>
+                        <div class="devops-tags">
+                            <span class="tag sm">Kafka</span>
+                            <span class="tag sm">Go</span>
+                            <span class="tag sm">Docker</span>
+                            <span class="tag sm">Microservices</span>
+                        </div>
+                    </article>
+
+                    <article class="devops-card">
+                        <div class="devops-card-header">
+                            <div class="devops-icon">&#9670;</div>
+                            <h3>
+                                Pulumi IaC — Cloud Infrastructure Automation
+                            </h3>
+                        </div>
+                        <p>
+                            Infrastructure automation with Pulumi using
+                            TypeScript. Covers multi-region AWS deployments: ECS
+                            services, RDS clusters, S3/CloudFront, and secrets
+                            management with AWS Secrets Manager.
+                        </p>
+                        <div class="devops-tags">
+                            <span class="tag sm">Pulumi</span>
+                            <span class="tag sm">TypeScript</span>
+                            <span class="tag sm">AWS</span>
+                            <span class="tag sm">ECS</span>
+                        </div>
+                    </article>
+
+                    <article class="devops-card">
+                        <div class="devops-card-header">
+                            <div class="devops-icon">&#9670;</div>
+                            <h3>DevSecOps CI/CD Pipeline</h3>
+                        </div>
+                        <p>
+                            10-stage GitHub Actions pipeline with integrated
+                            security gates: Trivy image scanning, Semgrep SAST,
+                            Checkov IaC linting, OWASP dependency audit, and
+                            automated SBOM generation.
+                        </p>
+                        <div class="devops-tags">
+                            <span class="tag sm">GitHub Actions</span>
+                            <span class="tag sm">Trivy</span>
+                            <span class="tag sm">Semgrep</span>
+                            <span class="tag sm">OWASP</span>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <section class="section" id="contact">
+                <h2>Get in Touch</h2>
+                <div class="contact-links">
+                    <a
+                        href="https://github.com/mostafizur-raahman"
+                        target="_blank"
+                        rel="noopener"
+                        class="contact-btn"
+                        >GitHub</a
+                    >
+                    <a href="mailto:mostafizur@example.com" class="contact-btn"
+                        >Email</a
+                    >
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 Mostafizur Rahman</p>
+        </footer>
+
+        <script>
+            // Mobile nav toggle
+            const toggle = document.getElementById("navToggle");
+            const links = document.getElementById("navLinks");
+            toggle.addEventListener("click", () => {
+                links.classList.toggle("open");
+                toggle.classList.toggle("active");
+            });
+            // Close on link click
+            links.querySelectorAll("a").forEach((a) => {
+                a.addEventListener("click", () => {
+                    links.classList.remove("open");
+                    toggle.classList.remove("active");
+                });
+            });
+            // Active nav highlight on scroll
+            const sections = document.querySelectorAll("section[id]");
+            const navLinks = document.querySelectorAll(".nav-link");
+            const observer = new IntersectionObserver(
+                (entries) => {
+                    entries.forEach((e) => {
+                        if (e.isIntersecting) {
+                            navLinks.forEach((l) => {
+                                l.classList.toggle(
+                                    "active",
+                                    l.getAttribute("href") ===
+                                        "#" + e.target.id,
+                                );
+                            });
+                        }
+                    });
+                },
+                { threshold: 0.4 },
+            );
+            sections.forEach((s) => observer.observe(s));
+        </script>
+    </body>
+</html>
